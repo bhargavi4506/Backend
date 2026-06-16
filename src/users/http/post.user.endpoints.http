@@ -1,0 +1,10 @@
+POST http://localhost:3002/users/create
+Content-Type: application/json
+
+
+{
+  "firstName":"Bhargavi",
+  "lastName": "Odnala",
+  "email": "honey@gmail.com",
+  "password": "Bhargavi@123"
+}

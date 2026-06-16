@@ -1,0 +1,7 @@
+DELETE http://localhost:3002/tasks
+Content-Type: application/json
+
+
+{
+  "_id": "69479a3a8e8dc80fec8fab48"
+}

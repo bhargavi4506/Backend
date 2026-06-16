@@ -1,0 +1,13 @@
+PATCH http://localhost:3002/tasks
+Content-Type: application/json 
+
+
+{
+  "_id": "69456af46338d0ba42276d81",
+  "title": "Newly Updated Task",
+  "dueDate": "2025-01-01T12:00:00Z",
+  "description":
+    "This is a sample task description.",
+  "priority": "normal",
+  "status": "todo"
+}

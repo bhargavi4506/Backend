@@ -1,0 +1,12 @@
+POST http://localhost:3002/tasks
+Content-Type : application/json
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2OTUyNzkwMjU2MjFiZTZhZTVmM2JjNDIiLCJlbWFpbCI6ImhvbmV5QGdtYWlsLmNvbSIsImlhdCI6MTc2NzAxNDA1MSwiZXhwIjoxNzY3MTAwNDUxfQ.fu0oJvX7v6dSKxjp26tQzMuFxRqr1h2kBqT4xGfVepk
+
+{
+  "title": "Title with a user",
+  "dueDate": "2025-01-01T12:00:00Z",
+  "description":
+    "This is a sample task description.",
+  "priority": "normal",
+  "status": "todo"
+}
